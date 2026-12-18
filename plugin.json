@@ -1,0 +1,17 @@
+{
+  "name": "prj-project-charter-scope-wbs",
+  "displayName": "Creating Clear Project Charters, Scope Boundaries, and WBS Milestones (Lập Project Charter, ranh giới phạm vi và cấu trúc phân rã WBS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-project-charter-scope-wbs",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Creating Clear Project Charters, Scope Boundaries, and WBS Milestones | Lập Project Charter, ranh giới phạm vi và cấu trúc phân rã WBS - Soạn thảo Project Charter chuẩn điều hành",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-project-charter-scope-wbs (Lập Project Charter, ranh giới phạm vi và cấu trúc phân rã WBS) to my current task",
+    "Validate inputs and checklist for prj-project-charter-scope-wbs"
+  ]
+}
